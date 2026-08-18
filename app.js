@@ -5,8 +5,8 @@ let finishedMatches = 501;
 let priceTicket = 500;
 // user interactions
 
-// let managerName = prompt("Type your manager name");
-// alert(`Greetings, ${managerName}`);
+let managerName = prompt("Type your manager name");
+alert(`Greetings, ${managerName}`);
 
 // Strings and numbers
 console.log(clubName.toUpperCase());
